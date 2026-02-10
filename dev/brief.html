@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="format-detection" content="date=no">
+	<meta name="format-detection" content="address=no">
+	<meta name="format-detection" content="email=no">
+	<!-- <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" /> -->
+	<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+
+	<title>Gasfort</title>
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<!-- Favicon -->
+	<!-- <link rel="icon" href="img/fav.png" type="image/x-icon">
+	<link rel="shortcut icon" href="img/fav.png" type="image/x-icon"> -->
+	<!-- OG -->
+	<meta property="og:locale" content="ru-Ru">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="">
+	<meta property="og:description" content="">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vjik/arcticModal@master/arcticmodal/jquery.arcticmodal.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+	<link rel="stylesheet" type="text/css" href="css/main.css">
+
+</head>
+
+<body>
+	<div class="body-wrap">
+		<div class="menu">
+			<ul class="nav__list">
+				<li>
+					<a href="index.html#main"  >
+						Наш подход
+					</a>
+				</li>
+				<li>
+					<a href="index.html#cases"  >
+						Кейсы 
+					</a>
+				</li>
+				<li>
+					<a href="index.html#team"  >
+						Команда
+					</a>
+				</li>
+				<li>
+					<a href="index.html#footer"  >
+						Контакты
+					</a>
+				</li>
+			</ul>
+			<a href="#" class="nav__btn btn">
+				+ Связаться с нами
+			</a>
+		</div>
+		<header class="header" id="header">
+			<img src="img/fig1.svg" alt="" class="header__fig">
+			<nav class="nav">
+				<div class="container">
+					<div class="nav__box q">
+						<a href="index.html" class="nav__logo">
+							<img src="img/logo.svg" alt="">
+						</a>
+						<ul class="nav__list">
+							<li>
+								<a href="index.html#main"  >
+									Наш подход
+								</a>
+							</li>
+							<li>
+								<a href="index.html#cases"  >
+									Кейсы 
+								</a>
+							</li>
+							<li>
+								<a href="index.html#team"  >
+									Команда
+								</a>
+							</li>
+							<li>
+								<a href="index.html#footer"  >
+									Контакты
+								</a>
+							</li>
+						</ul>
+						<a href="#" class="nav__btn btn">
+							+ Связаться с нами
+						</a>
+						<div class="menu-btn"></div>
+					</div>
+				</div>
+			</nav>
+		</header>
+		<section class="brief" id="brief">
+			<img src="img/el3.svg" alt="" class="brief__icon1">
+			<img src="img/st.svg" alt="" class="brief__icon2">
+			<img src="img/el3.svg" alt="" class="brief__icon3">
+			<img src="img/smile1.png" alt="" class="header__icon1">
+			<img src="img/smile2.png" alt="" class="header__icon2">
+			<img src="img/smile3.png" alt="" class="header__icon3">
+			<img src="img/line11.svg" alt="" class="header__fig">
+			<div class="container">
+				<h1>
+					Обсудить <span class="yel"> проект</span>
+				</h1>
+				<div class="brief__wrap">
+					<form class="brief-form form">
+						<!-- Услуги -->
+						<div class="form-block">
+							<img src="img/arow1.svg" alt="" class="brief__arrow">
+							<h2>Услуги</h2>
+							<div class="options">
+								<label class="option">
+									<input type="checkbox" name="service">
+									<span>Аудит БП и UX-аналитика</span>
+								</label>
+								<label class="option">
+									<input type="checkbox" name="service">
+									<span>UX-тестирование</span>
+								</label>
+								<label class="option">
+									<input type="checkbox" name="service">
+									<span>Дизайн интерфейсов</span>
+								</label>
+								<label class="option">
+									<input type="checkbox" name="service">
+									<span>Веб-разработка и интеграции</span>
+								</label>
+								<label class="option">
+									<input type="checkbox" name="service">
+									<span>Разработка мобильных приложений</span>
+								</label>
+							</div>
+							<div class="form-item">
+								<input type="text" name="name" class="form-input form__field" required>
+								<label class="form-label">Свой вариант</label>
+							</div>
+						</div>
+
+						<!-- Бюджет -->
+						<div class="form-block">
+							<h2>Бюджет</h2>
+							<img src="img/arow1.svg" alt="" class="brief__arrow">
+							<div class="options">
+								<label class="option"><input type="radio" name="budget"><span>Менее 1 млн</span></label>
+								<label class="option"><input type="radio" name="budget"><span>1–3 млн</span></label>
+								<label class="option"><input type="radio" name="budget"><span>3–5 млн</span></label>
+								<label class="option"><input type="radio" name="budget"><span>5–10 млн</span></label>
+								<label class="option"><input type="radio" name="budget"><span>10–25 млн</span></label>
+								<label class="option"><input type="radio" name="budget"><span>25–50 млн</span></label>
+								<label class="option"><input type="radio" name="budget"><span>Более 50 млн</span></label>
+							</div>
+							<div class="form-item">
+								<input type="text" name="name" class="form-input form__field" required>
+								<label class="form-label">Свой вариант бюджета</label>
+							</div>
+						</div>
+
+						<!-- Задача -->
+						<div class="form-block">
+							<h2>Задача</h2>
+							<img src="img/arow2.svg" alt="" class="brief__arrow">
+							<div class="form-item">
+								<input type="text" name="name" class="form-input form__field" required>
+								<label class="form-label">Описание</label>
+							</div>
+							<label class="file-btn">
+								<img src="img/add.svg" alt="" class="svg">
+								Прикрепить файл
+								<input type="file" hidden>
+							</label>
+						</div>
+
+						<!-- Контактные данные -->
+						<div class="form-block">
+							<h2>Контактные данные</h2>
+							<img src="img/arow3.svg" alt="" class="brief__arrow">
+							<div class="form-block_cont">
+								<div class="form-item">
+									<input type="text" name="name" class="form-input form__field" required>
+									<label class="form-label">Компания</label>
+								</div>
+								<div class="form-item">
+									<input type="text" name="name" class="form-input form__field" required>
+									<label class="form-label">Имя</label>
+								</div>
+								<div class="form-item">
+									<input type="email" name="email" class="form-input form__field" required>
+									<label class="form-label">E-mail</label>
+								</div>
+								<div class="form-item">
+									<input type="tel" name="tel" class="form-input form__field tel" required>
+									<label class="form-label">Телефон</label>
+								</div>
+							</div>
+						</div>
+
+						<!-- Откуда узнали -->
+						<div class="form-block">
+							<h2>Откуда вы узнали о нас?</h2>
+							<img src="img/arow4.svg" alt="" class="brief__arrow">
+							<div class="options">
+								<label class="option">
+									<input type="radio" name="pp">
+									<span>Рейтинги</span>
+								</label>
+								<label class="option">
+									<input type="radio" name="pp">
+									<span>Рекомендации</span>
+								</label>
+								<label class="option">
+									<input type="radio" name="pp">
+									<span>Работы</span>
+								</label>
+								<label class="option">
+									<input type="radio" name="pp">
+									<span>СМИ</span>
+								</label>
+								<label class="option">
+									<input type="radio" name="pp">
+									<span>Соцсети</span>
+								</label>
+							</div>
+						</div>
+						<button class="btn">
+							Отправить
+						</button>
+						<p class="proj__sub">
+							Нажимая на кнопку, вы даете согласие на <a href="#" target="_blank"> обработку персональных данных</a> <br> и соглашаетесь с <a href="#" target="_blank"> политикой конфиденциальности</a>.
+						</p>
+					</form>
+				</div>
+			</div>
+		</section>
+		<footer class="footer" id="footer">
+			<div class="container">
+				<div class="footer__wrap">
+					<div class="footer__box">
+						<div class="footer__top q">
+							<div class="footer__info">
+								<p class="footer__name">
+									Оставьте заявку, <br>
+									чтобы обсудить проект
+								</p>
+								<div class="footer__links q">
+									<a href="#" class="btn">
+										Оставить заявку
+									</a>
+									<a href="#" class="btn" target="_blank">
+										Написать в Telegram
+									</a>
+								</div>
+							</div>
+							<div class="footer__content q">
+								<ul>
+									<li>
+										<a href="index.html#main"  >
+											Наш подход
+										</a>
+									</li>
+									<li>
+										<a href="index.html#cases"  >
+											Кейсы 
+										</a>
+									</li>
+									<li>
+										<a href="index.html#team"  >
+											Команда
+										</a>
+									</li>
+									<li>
+										<a href="index.html#footer"  >
+											Контакты
+										</a>
+									</li>
+								</ul>
+								<div class="footer__socials">
+									<a href="#" target="_blank">
+										Telegram
+									</a>
+									<a href="#" target="_blank">
+										WhatsApp
+									</a>
+								</div>
+							</div>
+						</div>
+						<div class="footer__bottom">
+							<p>
+								© Gasfort 2025
+							</p>
+							<a href="#">
+								Политика конфиденциальности
+							</a>
+							<a href="#">
+								Документы
+							</a>
+						</div>
+					</div>
+					<img src="img/footer-logo.svg" alt="" class="footer__title">
+				</div>
+			</div>
+		</footer>
+		<div style="display:none;">
+			<div class="box-modal" id="popup-thank">
+				<div class="popup-call__box">
+					<img src="img/thank.svg" alt="">
+					<p>
+						Ваша заявка <br>
+						успешно отправлена
+					</p>
+					<div class="box-modal__close articmodal-close">
+						Хорошо
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+	<script src="https://code.jquery.com/jquery-3.3.1.min.js?ver=5.1"></script>
+	<script src="js/all.js"></script>
+	<script src="https://cdn.jsdelivr.net/gh/vjik/arcticModal@master/arcticmodal/jquery.arcticmodal.js"></script>
+	<!-- Подключен файл-валидатор, для проверки формы на заполненность  -->
+	<script type="text/javascript"
+		src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.14.0/jquery.validate.js"></script>
+</body>
+
+</html>
